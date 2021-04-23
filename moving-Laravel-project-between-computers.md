@@ -24,8 +24,9 @@ DB_PASSWORD=admin
 
 ## database
 You may also seed your database using the migrate:fresh command in combination with the --seed option, which will drop all tables and re-run all of your migrations. This command is useful for completely re-building your database:
-
+``
 php artisan migrate:fresh --seed
+```
 
 ## generate a new Application Key
 ```
