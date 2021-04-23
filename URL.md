@@ -1,4 +1,6 @@
 Laravel: 8 (may compatible in other version)
+
+url helper
 ```
 use Illuminate\Routing\UrlGenerator
 
@@ -12,3 +14,18 @@ echo url()->full();
 echo url()->previous();
 ```
 
+## Each of these methods may also be accessed via the URL facade:
+```
+use Illuminate\Support\Facades\URL;
+
+echo URL::current();
+```
+
+Generating a URL inside view
+```
+{{ url('index') }}
+```
+or
+```
+<a href="{{ route('home') }}">Home</a>
+```
