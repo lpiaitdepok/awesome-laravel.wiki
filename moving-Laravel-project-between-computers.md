@@ -32,3 +32,8 @@ php artisan migrate:fresh --seed
 ```
 php artisan key:generate
 ```
+
+## to load class. Otherwise you will get an error saying the class cannot be found.
+```
+composer dump-autoload
+```
