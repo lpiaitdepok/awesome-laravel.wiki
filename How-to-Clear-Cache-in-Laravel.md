@@ -20,11 +20,11 @@ php artisan route:clear
 ### Clear Configuration Cache
 You can use config:clear to clear the config cache of the Laravel application.
 ```
-php artisan config:clear
+php artisan config:cache
 ```
 and then
 ```
-php artisan config:cache
+php artisan config:clear
 ```
 
 ### Clear Compiled Views Cache
@@ -51,6 +51,12 @@ php artisan optimize:clear
 ### Reoptimized class loader:
 ```
 php artisan optimize
+```
+
+##
+
+```
+php artisan clear-compiled
 ```
 
 ## Clear Cache in Laravel (Browser)
