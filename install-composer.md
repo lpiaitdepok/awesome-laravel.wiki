@@ -16,7 +16,12 @@ Now set path, So we can access composer from cmd.
 * You should see a section of control Panel - Control Panel\System and Security\System.
 * Click **Advanced System Settings** on the Left menu.
 * Click **Environment Variables** towards the bottom of the window.
-* Select PATH in the user variables list.
-* Append your PHP Path (C:\Users\<your user name>\AppData\Roaming\Composer) to your PATH variable, separated from the already existing string by a semi colon.
+* Select PATH in the user variables and system variables list.
+* Append your Path example (C:\Users\<your user name>\AppData\Roaming\Composer) to your PATH variable, separated from the already existing string by a semi colon.
+```
+C:\Users\<UserName>\AppData\Roaming\Composer
+C:\Users\<username>\AppData\Local\Composer
+C:\ProgramData\ComposerSetup\bin\
+```
 * Click OK
 * Restart your machine. Or, restart explorer
