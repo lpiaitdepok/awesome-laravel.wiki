@@ -8,3 +8,15 @@ This is the easiest way to get Composer set up on your machine.
 Download and run Composer-Setup.exe. It will install the latest Composer version and set up your PATH so that you can call composer from any directory in your command line.
 
 Note: Close your current terminal. Test usage with a new terminal: This is important since the PATH only gets loaded when the terminal starts.
+
+## Set Path
+Now set path, So we can access composer from cmd.
+* Right Click My Computer or This PC shortcut.
+* Click Properties.
+* You should see a section of control Panel - Control Panel\System and Security\System.
+* Click **Advanced System Settings** on the Left menu.
+* Click **Environment Variables** towards the bottom of the window.
+* Select PATH in the user variables list.
+* Append your PHP Path (C:\Users\<your user name>\AppData\Roaming\Composer) to your PATH variable, separated from the already existing string by a semi colon.
+* Click OK
+* Restart your machine. Or, restart explorer
