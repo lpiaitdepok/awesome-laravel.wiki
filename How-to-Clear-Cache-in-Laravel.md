@@ -12,7 +12,7 @@ To clear route cache of your Laravel application execute the following command f
 ```
 php artisan route:cache
 ```
-and
+and then
 ```
 php artisan route:clear
 ```
@@ -25,6 +25,10 @@ php artisan config:clear
 
 ### Clear Compiled Views Cache
 Also, you may need to clear compiled view files of your Laravel application. To clear compiled view files run the following command from the terminal.
+```
+php artisan view:cache
+```
+and then
 ```
 php artisan view:clear
 ```
