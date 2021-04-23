@@ -22,6 +22,10 @@ You can use config:clear to clear the config cache of the Laravel application.
 ```
 php artisan config:clear
 ```
+and then
+```
+php artisan config:cache
+```
 
 ### Clear Compiled Views Cache
 Also, you may need to clear compiled view files of your Laravel application. To clear compiled view files run the following command from the terminal.
