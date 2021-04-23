@@ -27,5 +27,5 @@ Generating a URL inside view
 ```
 or
 ```
-<a href="{{ route('home') }}">Home</a>
+<a href="{{ route('index') }}">Index</a>
 ```
