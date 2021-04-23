@@ -1,6 +1,11 @@
 ## System Requirements
 Composer requires PHP 5.3.2+ to run. A few sensitive php settings and compile flags are also required, but when using the installer you will be warned about any incompatibilities.
 
+## Download and Install Visual C++
+In order to run PHP on Windows 10, you will need to install Visual C++ Redistributable.
+
+## Download and Extract PHP or XAMPP server
+
 ## Installation - Windows
 ### Using the Installer
 This is the easiest way to get Composer set up on your machine.
@@ -24,4 +29,8 @@ C:\Users\<username>\AppData\Local\Composer
 C:\ProgramData\ComposerSetup\bin\
 ```
 * Click OK
-* Restart your machine. Or, restart explorer
+* Restart your machine. Or, restart explorer.
+
+## Test Composer
+* Open up Command Prompt and type **composer -V** (that’s uppercase V).
+* If all was installed correctly, you should see a version number.
