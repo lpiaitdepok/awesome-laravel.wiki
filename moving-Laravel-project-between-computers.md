@@ -24,7 +24,7 @@ DB_PASSWORD=admin
 
 ## database
 You may also seed your database using the migrate:fresh command in combination with the --seed option, which will drop all tables and re-run all of your migrations. This command is useful for completely re-building your database:
-``
+```
 php artisan migrate:fresh --seed
 ```
 
@@ -36,4 +36,9 @@ php artisan key:generate
 ## to load class. Otherwise you will get an error saying the class cannot be found.
 ```
 composer dump-autoload
+```
+
+## Clear the old boostrap/cache/compiled.php
+```
+php artisan clear-compiled
 ```
