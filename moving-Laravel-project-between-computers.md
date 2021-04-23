@@ -37,6 +37,10 @@ php artisan key:generate
 ```
 composer dump-autoload
 ```
+or
+```
+composer dumpautoload
+```
 
 ## Clear the old boostrap/cache/compiled.php
 ```
