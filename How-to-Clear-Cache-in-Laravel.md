@@ -29,6 +29,17 @@ Also, you may need to clear compiled view files of your Laravel application. To 
 php artisan view:clear
 ```
 
+### To clear all Laravel's cache
+Compiled views cleared!
+Application cache cleared!
+Route cache cleared!
+Configuration cache cleared!
+Compiled services and packages files removed!
+Caches cleared successfully!
+```
+php artisan optimize:clear
+```
+
 ## Clear Cache in Laravel (Browser)
 Most of the shared hosting providers don’t provide SSH access to the systems. In that case, you can clear the Laravel cache by calling the URL in the browser. You can simply place the below code in your routes/web.php file of the Laravel application. Then access this URL in the browser to clear the cache of the Laravel application.
 ```php
