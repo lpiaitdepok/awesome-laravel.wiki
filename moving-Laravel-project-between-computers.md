@@ -46,3 +46,8 @@ composer dumpautoload
 ```
 php artisan clear-compiled
 ```
+
+## Updating composer to stable channel version.
+```
+composer self-update --stable
+```
