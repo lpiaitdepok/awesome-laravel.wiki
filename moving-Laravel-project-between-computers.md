@@ -34,6 +34,11 @@ php artisan key:generate
 ```
 
 ## to load class. Otherwise you will get an error saying the class cannot be found.
+* PATH vendor/composer/autoload_classmap.php
+* Composer dump-autoload won’t download a thing.
+* It just regenerates the list of all classes that need to be included in the project (autoload_classmap.php).
+* Ideal for when you have a new class inside your project.
+* autoload_classmap.php also includes the providers in config/app.php
 ```
 composer dump-autoload
 ```
