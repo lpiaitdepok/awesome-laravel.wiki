@@ -7,6 +7,14 @@ cd example-app
 
 php artisan serve
 ```
+or
+```
+composer create-project --prefer-dist laravel/laravel example-app
+
+cd example-app
+
+php artisan serve
+```
 
 ## The Laravel Installer
 Or, you may install the Laravel Installer as a global Composer dependency:
