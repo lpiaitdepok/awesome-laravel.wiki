@@ -15,6 +15,8 @@ php artisan make:model model_name --migration
 output
 ```
 app\Models\model_name.php
+and
+database\migrations\timestamp_create_model_names_table.php
 ```
 
 ```
