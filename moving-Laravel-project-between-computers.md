@@ -56,3 +56,8 @@ php artisan clear-compiled
 ```
 composer self-update --stable
 ```
+
+## adds new packages to the composer. json file from the current directory.
+```
+composer require vendor\package_name
+```
