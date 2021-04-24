@@ -53,8 +53,7 @@ php artisan optimize:clear
 php artisan optimize
 ```
 
-##
-
+## Manually clear compiled class
 ```
 php artisan clear-compiled
 ```
