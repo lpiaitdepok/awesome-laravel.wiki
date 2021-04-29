@@ -1,0 +1,18 @@
+## Configuration
+.env file
+or
+config/database.php
+
+## Read a database
+use Illuminate\Support\Facades\DB;
+
+$users = DB::select('select * from users');
+
+foreach ($users as $user) {
+    echo $user->name;
+}
+
+## Update a database
+use Illuminate\Support\Facades\DB;
+
+DB::insert('insert into users (id, name) values (?, ?)', [1, 'Marc']);
