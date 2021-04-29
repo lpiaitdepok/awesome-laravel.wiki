@@ -1,7 +1,7 @@
 Welcome to the awesome-laravel wiki!
 
 ## Comment
-How to comment in webpage
+[How to comment in webpage](https://github.com/lpiaitdepok/awesome-laravel/wiki/comment)
 
 ## Install Laravel
-How to install laravel
+[How to install laravel](https://github.com/lpiaitdepok/awesome-laravel/wiki/install-laravel)
