@@ -25,7 +25,11 @@ Generating a URL inside view
 ```
 {{ url('index') }}
 ```
-or
+or for name routing
 ```
+// edit on \routes\web.php
+Route::get('/', function() { 
+})->name('index');
+// edit on \resources\views\*.blade.php
 <a href="{{ route('index') }}">Index</a>
 ```
