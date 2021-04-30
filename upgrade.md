@@ -1,5 +1,5 @@
 ## upgrade composer
-composer self-update --stabl
+composer self-update --stable
 
 ## downgrade composer
 composer self-update --1
