@@ -23,7 +23,7 @@ php artisan migrate:status --database=mysql
 php artisan migrate:status --path=database/migrations
 ```
 
-## display display the domain, method, URI, name, action and middleware for the routes it includes in the generated table.
+## display the domain, method, URI, name, action and middleware for the routes it includes in the generated table.
 ```
 php artisan route:list
 ```
