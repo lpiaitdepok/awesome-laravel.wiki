@@ -6,7 +6,8 @@ output
 ```
 app\Http\Controllers\controller_name.php
 ```
-
+## Resources
+php artisan make:controller controller_name --resource
 
 ## Model dan Migration
 ```
@@ -19,6 +20,7 @@ and
 database\migrations\timestamp_create_model_names_table.php
 ```
 
+## Login
 ```
 php artisan make:auth
 ```
