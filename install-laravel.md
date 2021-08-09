@@ -42,4 +42,7 @@ composer install --no-interaction --no-dev
 ```
 
 Next Pages:
+
 https://github.com/lpiaitdepok/awesome-laravel/wiki/Make-in-Laravel
+
+https://github.com/lpiaitdepok/awesome-laravel/wiki/moving-Laravel-project-between-computers
