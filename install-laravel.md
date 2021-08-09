@@ -40,3 +40,6 @@ GNU / Linux Distributions: $HOME/.config/composer/vendor/bin or $HOME/.composer/
 ```
 composer install --no-interaction --no-dev
 ```
+
+Next Pages:
+https://github.com/lpiaitdepok/awesome-laravel/wiki/Make-in-Laravel
