@@ -33,3 +33,9 @@ Route::get('/', function() {
 // edit on \resources\views\*.blade.php
 <a href="{{ route('index') }}">Index</a>
 ```
+
+Next page:
+
+https://github.com/lpiaitdepok/awesome-laravel/wiki/URL-2
+
+https://github.com/lpiaitdepok/awesome-laravel/wiki/passing-data-to-view-in-Laravel
