@@ -1,3 +1,5 @@
+Blade view files use the .blade.php file extension and are typically stored in the resources/views directory.
+
 ### If statements
 ```
 @if (count($records) === 1)
