@@ -34,7 +34,7 @@ Windows: %USERPROFILE%\AppData\Roaming\Composer\vendor\bin
 GNU / Linux Distributions: $HOME/.config/composer/vendor/bin or $HOME/.composer/vendor/bin
 ```
 
-## for optimization on production.
+## For Optimization on Production.
 * Install application dependencies, such as the Laravel framework itself.
 * If you run composer update in development and commit the `composer.lock` file to your repository, then `composer install` will install the exact same versions in production.
 ```
