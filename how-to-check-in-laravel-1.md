@@ -27,3 +27,13 @@ php artisan migrate:status --path=database/migrations
 ```
 php artisan route:list
 ```
+
+## display composer configuration
+```
+composer config --list --global
+```
+
+## display composer package path
+```
+composer global show
+```
