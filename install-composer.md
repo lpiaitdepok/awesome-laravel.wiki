@@ -5,6 +5,15 @@ Composer requires PHP 5.3.2+ to run. A few sensitive php settings and compile fl
 In order to run PHP on Windows 10, you will need to install Visual C++ Redistributable.
 
 ## Download and Extract PHP or XAMPP server
+requirement:
+Before start installation, Open php.ini file, you can find this file in the "C:\xampp\php" path.
+
+Make sure these lines are enable by removing the semicolon (;) from the start.
+```
+extension=php_openssl.dll
+extension=php_curl.dll
+```
+Restart your xampp, extension should be enabled after that. Now we are ready to install Composer set up ( go to next step ).
 
 ## Installation - Windows
 ### Using the Installer
