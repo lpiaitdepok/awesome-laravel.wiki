@@ -9,3 +9,9 @@ php -v
 mysql -V
 ```
 must be in uppercase V
+
+### default composer user data location:
+```
+C:\Users\<user name>\AppData\Roaming\Composer
+C:\Users\<user name>\AppData\Local\Composer
+```
