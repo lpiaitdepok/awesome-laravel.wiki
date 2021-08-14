@@ -15,3 +15,8 @@ must be in uppercase V
 C:\Users\<user name>\AppData\Roaming\Composer
 C:\Users\<user name>\AppData\Local\Composer
 ```
+
+### to check for common problems.
+```
+composer diagnose
+```
