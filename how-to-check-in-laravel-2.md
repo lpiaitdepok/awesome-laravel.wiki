@@ -30,3 +30,5 @@ composer show
 ```
 composer show laravel/framework
 ```
+
+or open composer.json with your editor.
