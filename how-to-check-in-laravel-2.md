@@ -20,3 +20,13 @@ C:\Users\<user name>\AppData\Local\Composer
 ```
 composer diagnose
 ```
+
+### to show all package has been installed.
+```
+composer show
+```
+
+### to check which package has been installed.
+```
+composer show laravel/framework
+```
