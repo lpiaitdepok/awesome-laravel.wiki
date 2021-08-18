@@ -32,3 +32,8 @@ composer show laravel/framework
 ```
 
 or open composer.json with your editor.
+
+### Run this command in your project folder location in cmd:
+```
+php artisan --version
+```
