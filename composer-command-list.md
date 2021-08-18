@@ -18,3 +18,9 @@ List of packages installed, provided by the vendor.
 ```
 composer show 'guzzlehttp/*'
 ```
+Downloads and installs all the libraries and dependencies outlined in the composer.lock file.
+
+If the file does not exist it will look for composer.json and do the same, creating a composer.lock file.
+```
+composer install
+```
