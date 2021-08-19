@@ -61,3 +61,14 @@ composer self-update --stable
 ```
 composer require vendor\package_name
 ```
+
+Next page:
+https://github.com/lpiaitdepok/awesome-laravel/wiki/Database-1
+
+https://github.com/lpiaitdepok/awesome-laravel/wiki/install-composer
+
+https://github.com/lpiaitdepok/awesome-laravel/wiki/install-laravel
+
+https://github.com/lpiaitdepok/awesome-laravel/wiki/Edit-Pengaturan-pada-Folder-Config-Laravel
+
+https://github.com/lpiaitdepok/awesome-laravel/wiki/how-to-check-in-laravel-1
