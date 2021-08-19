@@ -24,3 +24,8 @@ DB::insert('insert into users (id, name) values (?, ?)', [1, 'Marc']);
 ```
 php artisan migrate:refresh
 ```
+
+## Refresh the database and run all database seeds...
+```
+php artisan migrate:refresh --seed
+```
