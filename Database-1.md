@@ -13,6 +13,14 @@ foreach ($users as $user) {
 }
 
 ## Update a database
+```
 use Illuminate\Support\Facades\DB;
-
+```
+```
 DB::insert('insert into users (id, name) values (?, ?)', [1, 'Marc']);
+```
+
+## effectively re-creates your entire database:
+```
+php artisan migrate:refresh
+```
