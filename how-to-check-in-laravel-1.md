@@ -33,7 +33,11 @@ php artisan route:list
 composer config --list --global
 ```
 
-## display composer package path
+## display composer package path / find Composer's global installation path
 ```
 composer global show
+```
+or
+```
+composer global about
 ```
