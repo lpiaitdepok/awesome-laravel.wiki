@@ -9,6 +9,8 @@
 * PDO PHP Extension
 * Tokenizer PHP Extension
 * XML PHP Extension
+* Composer has installed
+* Apache has installed
 
 ## Installation Via Composer
 If your computer already has PHP and Composer installed, you may create a new Laravel project by using Composer directly. After the application has been created, you may start Laravel's local development server using the Artisan CLI's serve command:
@@ -51,6 +53,15 @@ GNU / Linux Distributions: $HOME/.config/composer/vendor/bin or $HOME/.composer/
 * If you run composer update in development and commit the `composer.lock` file to your repository, then `composer install` will install the exact same versions in production.
 ```
 composer install --no-interaction --no-dev
+```
+
+## To install specific version of laravel try this command on terminal:
+```
+composer create-project --prefer-dist laravel/laravel:"5*" example-app
+```
+or 
+```
+composer create-project --prefer-dist laravel/laravel="^5*" example-app
 ```
 
 Next Pages:
