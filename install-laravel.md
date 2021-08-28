@@ -71,3 +71,5 @@ https://github.com/lpiaitdepok/awesome-laravel/wiki/Make-in-Laravel
 https://github.com/lpiaitdepok/awesome-laravel/wiki/Database-1
 
 https://github.com/lpiaitdepok/awesome-laravel/wiki/moving-Laravel-project-between-computers
+
+https://github.com/lpiaitdepok/awesome-laravel/wiki/composer-command-list
