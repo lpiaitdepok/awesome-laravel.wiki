@@ -10,6 +10,12 @@ php artisan
 php artisan clear-compiled
 ```
 
+### To create the symbolic link, you may use the storage:link Artisan command:
+
+```
+php artisan storage:link
+```
+
 ## to run the whole project without any additional configuration setup, as a local server under the port 8000. 
 ```
 php artisan serve
