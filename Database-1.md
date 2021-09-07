@@ -3,7 +3,7 @@
 or
 config/database.php
 
-## Read a database
+## Read a database ( Query Builder - Laravel 8 )
 use Illuminate\Support\Facades\DB;
 
 $users = DB::select('select * from users');
@@ -17,11 +17,14 @@ foreach ($users as $user) {
 use Illuminate\Support\Facades\DB;
 ```
 ```
-DB::insert('insert into users (id, name) values (?, ?)', [1, 'Marc']);
+$affected = DB::table('users')
+              ->where('id', 1)
+              ->update(['votes' => 1]);
 ```
 
 ## Insert a database
 ```
+use Illuminate\Support\Facades\DB;
 DB::table('users')->insert([
     'email' => 'kayla@example.com',
     'votes' => 0
@@ -30,6 +33,7 @@ DB::table('users')->insert([
 
 ## Delete a database
 ```
+use Illuminate\Support\Facades\DB;
 DB::table('users')->delete();
 
 DB::table('users')->where('votes', '>', 100)->delete();
