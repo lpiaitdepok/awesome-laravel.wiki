@@ -20,6 +20,21 @@ use Illuminate\Support\Facades\DB;
 DB::insert('insert into users (id, name) values (?, ?)', [1, 'Marc']);
 ```
 
+## Insert a database
+```
+DB::table('users')->insert([
+    'email' => 'kayla@example.com',
+    'votes' => 0
+]);
+```
+
+## Delete a database
+```
+DB::table('users')->delete();
+
+DB::table('users')->where('votes', '>', 100)->delete();
+```
+
 ## effectively re-creates your entire database:
 ```
 php artisan migrate:refresh
