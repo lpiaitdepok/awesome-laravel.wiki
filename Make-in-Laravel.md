@@ -9,6 +9,14 @@ app\Http\Controllers\controller_name.php
 ## Resources
 php artisan make:controller controller_name --resource
 
+* index()
+* create()
+* store()
+* show()
+* edit()
+* update()
+* destroy()
+
 ## Model dan Migration
 ```
 php artisan make:model model_name --migration
