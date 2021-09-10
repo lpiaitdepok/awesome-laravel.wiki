@@ -10,3 +10,6 @@ Welcome to the awesome-laravel wiki!
 
 ## Install Laravel
 [How to install laravel](https://github.com/lpiaitdepok/awesome-laravel/wiki/install-laravel)
+
+
+### Reference: [Laravel Documentation](https://laravel.com/docs)
