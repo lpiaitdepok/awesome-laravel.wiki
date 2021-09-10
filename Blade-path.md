@@ -1,6 +1,6 @@
 # public path:
 ```
-{{ url('/') }}/
+{{ url('/') }}
 ```
 
 laravel helper function_path.
