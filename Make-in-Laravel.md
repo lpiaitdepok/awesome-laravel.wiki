@@ -32,3 +32,8 @@ database\migrations\timestamp_create_model_names_table.php
 ```
 php artisan make:auth
 ```
+
+## make seeder
+```
+php artisan make:seeder UserSeeder
+```
