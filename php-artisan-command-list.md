@@ -20,3 +20,7 @@ php artisan storage:link
 ```
 php artisan serve
 ```
+or
+```
+php -S localhost:8000 -t public
+```
